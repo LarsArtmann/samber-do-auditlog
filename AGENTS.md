@@ -37,6 +37,9 @@ A `flake.nix` devShell is available for Nix users. No Makefile, no justfile.
 
 ---
 
+- Plain `buildflow` is the canonical gate (`--dry-run --verbose` first); never overlap two
+  full BuildFlow runs (SQLITE_BUSY on every checkpoint).
+
 ## Forwarding (PapDashboard collector)
 
 `forward/` streams events to a PapDashboard audit-run collector (unix socket
