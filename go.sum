@@ -58,8 +58,8 @@ github.com/larsartmann/go-branded-id v0.7.0 h1:k5KT50Kh0WmeniH0rQ3Gvm2RdSAQFZtuR
 github.com/larsartmann/go-branded-id v0.7.0/go.mod h1:gM5FhB6d23qZO8hIU/rHpUnm/6dwKy9UGMhgvXDqNsc=
 github.com/larsartmann/go-error-family v0.12.0 h1:HEtocvwaPe9udDusqDqV0pxN9Wx98KHQBK0MEHZupzg=
 github.com/larsartmann/go-error-family v0.12.0/go.mod h1:gB43rKC69SoPilihuze43OFqKYMGQxDNUi/25PF9MgE=
-github.com/larsartmann/go-ndjson v0.0.1 h1:wchwH5pv+0ZnFem/WrlGZA8dDGvZumT+OcVn5dbou3A=
-github.com/larsartmann/go-ndjson v0.0.1/go.mod h1:ueEJJ39Jei+zfPCEx455kpunYWZf/pkwn7HqETHrQkU=
+github.com/larsartmann/go-ndjson v0.1.0 h1:dvjRI8pIKBC677ONVFWudlpcsqAKv34dfPSvX3OcoJ4=
+github.com/larsartmann/go-ndjson v0.1.0/go.mod h1:HF28cPu6B8/drB94yyMrWKV6v/bgnu7yrHejUxh9zDs=
 github.com/larsartmann/go-output v0.38.7 h1:U6+bAttbScCmy8izcBQ4tLEQ5yYVHXjioAWJ5yocAA4=
 github.com/larsartmann/go-output v0.38.7/go.mod h1:9k8vw0V/M3vt+1qSkcQTcjBCXoyYPK8RUI/Xzx/YCSQ=
 github.com/larsartmann/go-output/d2 v0.38.7 h1:kXPMLAYvBZQFx1tTe6Rig50YJuhQWce/4XozLwGNK6M=
