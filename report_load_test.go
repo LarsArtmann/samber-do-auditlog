@@ -7,6 +7,7 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/larsartmann/go-ndjson/loader"
 	auditlog "github.com/larsartmann/samber-do-auditlog"
 )
 
@@ -274,22 +275,25 @@ func TestLoadReportFromBytes_MultiLineJSONReport(t *testing.T) {
 	}
 }
 
-func TestLoadReportFromBytes_NDJSONNoVersionOrEventType(t *testing.T) {
+func TestLoadReportFromBytes_NDJSONNoSignatureKeyIsRejected(t *testing.T) {
 	t.Parallel()
 
-	// Single-line JSON object without "version" or "event_type" — should
-	// default to NDJSON format detection.
+	// Single-line JSON object with neither a "version" nor an "event_type"
+	// key: go-ndjson v0.1.0 Detect rejects it with ErrUnknownFormat instead
+	// of silently detecting NDJSON.
 	input := []byte(
 		`{"sequence":1,"timestamp":"2026-01-01T00:00:00Z","phase":"after","container_id":"c","scope_id":"s","scope_name":"s","service_name":"x"}` + "\n",
 	)
 
 	_, format, err := auditlog.LoadReportFromBytes(input, auditlog.FormatAuto)
-	if err != nil {
-		t.Fatalf("LoadReportFromBytes: %v", err)
+	if err == nil {
+		t.Fatal("expected error for object without version or event_type key")
 	}
 
-	if format != auditlog.FormatNDJSON {
-		t.Errorf("format: want NDJSON, got %v", format)
+	assertErrIs(t, err, loader.ErrUnknownFormat, "expected ErrUnknownFormat")
+
+	if format != auditlog.FormatAuto {
+		t.Errorf("format: want FormatAuto, got %v", format)
 	}
 }
 
