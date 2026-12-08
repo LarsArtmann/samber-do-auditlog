@@ -69,7 +69,7 @@
               fileset = lib.fileset.gitTracked ./.;
             };
             subPackages = [ "cmd/auditlog" ];
-            vendorHash = "sha256-NQcCRnmC8j8klxh8EsfgruVWu1qTsLy5sQgR4RZhFKQ=";
+            vendorHash = "sha256-RK/c5piCtlTUmnc6EuQqJlrG9y91PIz2UGeDHx1O1kQ=";
             meta = with lib; {
               description = "Audit logging CLI for samber/do v2";
               homepage = "https://github.com/larsartmann/samber-do-auditlog";
