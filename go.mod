@@ -9,9 +9,9 @@ retract v0.9.0
 require (
 	github.com/a-h/templ v0.3.1100
 	github.com/invopop/jsonschema v0.14.0
-	github.com/larsartmann/go-atomic-write v0.6.2
+	github.com/larsartmann/go-atomic-write v0.7.0
 	github.com/larsartmann/go-error-family v0.12.0
-	github.com/larsartmann/go-ndjson v0.0.1
+	github.com/larsartmann/go-ndjson v0.1.0
 	// go-output uses mono-versioning: all sub-modules (d2/escape/graph/plantuml)
 	// are tagged together at the same version. Pin them in lockstep.
 	github.com/larsartmann/go-output v0.38.7
@@ -26,7 +26,7 @@ require (
 	github.com/larsartmann/go-output/serialization v0.38.7
 	github.com/larsartmann/go-output/table v0.38.7
 	github.com/larsartmann/go-output/tree v0.38.7
-	github.com/larsartmann/go-sse v0.6.2
+	github.com/larsartmann/go-sse v0.7.0
 	github.com/larsartmann/go-sse/ssetest v0.5.0
 	github.com/samber/do/v2 v2.1.0
 )
