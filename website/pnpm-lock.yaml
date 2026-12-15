@@ -34,8 +34,8 @@ importers:
         specifier: ^0.9.12
         version: 0.9.12(@emnapi/runtime@2.0.0-beta.2)(prettier@3.9.9)(typescript@6.0.3)
       html-validate:
-        specifier: ^11.21.1
-        version: 11.21.1
+        specifier: ^11.28.0
+        version: 11.28.0
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -621,8 +621,8 @@ packages:
   '@expressive-code/plugin-text-markers@0.44.2':
     resolution: {integrity: sha512-SNI7EgUSiADqbqUzzMbj1ZeC/r2pa5eg3KyFOGAd3a7EsIA4qzjXQLp+ODWQtHVDKFCdGs4J3ovSJUqvKIK96g==}
 
-  '@html-validate/stylish@6.1.0':
-    resolution: {integrity: sha512-ceNvF6/5hgvw/OrxXtdl2KurRVLN/Q/OkD/qminRRY/IIERmVaqJOpDF1nhRZMrOG/vyKKW0+Nxw6lSoHUP4Ow==}
+  '@html-validate/stylish@6.2.0':
+    resolution: {integrity: sha512-KBuDUKbUGGQ2BE5Ld2dYB5vrs7OHga5mm5igrafdK8qySPWV0fhsV8uKfsBb6TYSMtzPrM8/7+EaZ6i15R78bQ==}
     engines: {node: ^22.16.0 || >= 24.0.0}
 
   '@img/colour@1.1.0':
@@ -1685,8 +1685,8 @@ packages:
   html-escaper@3.0.3:
     resolution: {integrity: sha512-RuMffC89BOWQoY0WKGpIhn5gX3iI54O6nRA0yC124NYVtzjmFWBIiFd8M0x+ZdX0P9R4lADg1mgP8C7PxGOWuQ==}
 
-  html-validate@11.21.1:
-    resolution: {integrity: sha512-wop9wWStH8hgsDVv7zTZPF3i2qAVLe1eVGrSVE72A8QURM6En1JytTtSMTj7H0URi2aeSCuXdA/+p+0DbwMrMQ==}
+  html-validate@11.28.0:
+    resolution: {integrity: sha512-EeG7VwWOwy6mvGTnqlgnSeNj+ub8DW1CRJSW/3OCtKhnn6/7P8oYV13t1YObkmEBgwuAErdf9ZTXLFIql13pYA==}
     engines: {node: ^22.22.0 || >= 24.8.0}
     hasBin: true
     peerDependencies:
@@ -2145,6 +2145,11 @@ packages:
 
   semver@7.8.5:
     resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -3120,7 +3125,7 @@ snapshots:
     dependencies:
       '@expressive-code/core': 0.44.2
 
-  '@html-validate/stylish@6.1.0': {}
+  '@html-validate/stylish@6.2.0': {}
 
   '@img/colour@1.1.0':
     optional: true
@@ -4165,14 +4170,14 @@ snapshots:
 
   html-escaper@3.0.3: {}
 
-  html-validate@11.21.1:
+  html-validate@11.28.0:
     dependencies:
-      '@html-validate/stylish': 6.1.0
+      '@html-validate/stylish': 6.2.0
       '@sidvind/better-ajv-errors': 7.0.0(ajv@8.20.0)
       ajv: 8.20.0
       kleur: 4.1.5
       prompts: 2.4.2
-      semver: 7.8.5
+      semver: 7.8.6
 
   html-void-elements@3.0.0: {}
 
@@ -4745,6 +4750,8 @@ snapshots:
   sax@1.6.1: {}
 
   semver@7.8.5: {}
+
+  semver@7.8.6: {}
 
   sharp@0.35.5(@types/node@24.19.1):
     dependencies:
