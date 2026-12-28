@@ -37,12 +37,12 @@
     "@astrojs/sitemap": "^3.7.8",
     "@astrojs/starlight": "^0.42.5",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "html-validate": "^11.29.0",
+    "html-validate": "^11.30.0",
     "typescript": "^6.0.3"
   },
   "overrides": {
