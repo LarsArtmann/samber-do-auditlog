@@ -14,13 +14,13 @@ require (
 	github.com/larsartmann/go-ndjson v0.1.0
 	// go-output uses mono-versioning: all sub-modules (d2/escape/graph/plantuml)
 	// are tagged together at the same version. Pin them in lockstep.
-	github.com/larsartmann/go-output v0.38.7
+	github.com/larsartmann/go-output v0.39.1
 	github.com/larsartmann/go-output/d2 v0.38.7
 	github.com/larsartmann/go-output/daghtml v0.38.7
 	github.com/larsartmann/go-output/delimited v0.38.7
-	github.com/larsartmann/go-output/escape v0.38.7
+	github.com/larsartmann/go-output/escape v0.39.1
 	github.com/larsartmann/go-output/graph v0.38.7
-	github.com/larsartmann/go-output/markdown v0.38.7
+	github.com/larsartmann/go-output/markdown v0.39.1
 	github.com/larsartmann/go-output/markup v0.38.7
 	github.com/larsartmann/go-output/plantuml v0.38.7
 	github.com/larsartmann/go-output/serialization v0.38.7
@@ -54,7 +54,7 @@ require (
 	github.com/go-faster/jx v1.2.0 // indirect
 	github.com/go-faster/yaml v0.4.6 // indirect
 	github.com/gofrs/flock v0.13.1 // indirect
-	github.com/larsartmann/go-branded-id v0.7.0 // indirect
+	github.com/larsartmann/go-branded-id v0.8.0 // indirect
 	github.com/larsartmann/go-sse/sseparse v0.2.1 // indirect
 	github.com/lucasb-eyer/go-colorful v1.4.1 // indirect
 	github.com/mattn/go-colorable v0.1.15 // indirect
