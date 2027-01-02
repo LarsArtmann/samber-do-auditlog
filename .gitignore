@@ -58,6 +58,7 @@ ehthumbs.db
 audit-log.*
 workflow-audit-log.*
 .buildflow-workflow-baseline.json
+buildflow-fsprobe-*
 
 ## Go
 *.exe
